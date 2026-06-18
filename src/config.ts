@@ -1,0 +1,27 @@
+export const GAME = {
+  WIDTH: 1600,
+  HEIGHT: 720,
+  WORLD_WIDTH: 6000,
+  GROUND_Y: 580,
+  BG_COLOR: 0x0a0a12,
+};
+
+export const PLAYER = {
+  SPEED: 280,
+  MAX_HP: 100,
+  DASH_SPEED: 520,
+  DASH_DURATION: 180,
+  DASH_COOLDOWN: 1500,
+  DASH_IFRAME: 200,
+  SKILL_COOLDOWN: 5000,
+  SKILL_DAMAGE: 40,
+};
+
+export const CAMERA = {
+  FOLLOW_DELAY: 200,
+  FOLLOW_SPEED: 0.1,
+};
+
+export const COMBO = {
+  WINDOW: 600,
+};
